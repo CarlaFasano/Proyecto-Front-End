@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <script src="JS/script.js"></script>
+    <script src="JS/script.js" defer></script>
 
 </head>
 <body>
@@ -28,7 +28,7 @@
 
             <ul class="header__actions">
                     <li class="nav__item"><a class="nav__link" href="#"><i class="fa-solid fa-user"></i>Mi cuenta</a></li>
-                    <li class="nav__item"><a class="nav__link" href="#"><i class="fa-solid fa-cart-shopping"></i>Carrito</a></li>
+                    <li class="nav__item"><a class="nav__link" id="cart-open" href="#"><i class="fa-solid fa-cart-shopping"></i>Carrito</a></li>
             </ul>
 
         </header>
@@ -49,7 +49,7 @@
                         <a class="products__link" href="#"><h3 class="products__title">Animal Farm - George Orwell</h3></a>
                         <p class="products__description">Libro usado. En inglés. Tamaño bolsillo.</p>
                         <p class="products__price">$5000</p>
-                        <button class="products__button" type="button"
+                        <button class="all-products__button" type="button"
                         data-id="1"
                         data-name="Animal Farm - George Orwell"
                         data-price="5000">
@@ -61,7 +61,7 @@
                         <a class="products__link" href="#"><h3 class="products__title">1984 - George Orwell</h3></a>
                         <p class="products__description">Libro usado. En español. Edición especial.</p>
                         <p class="products__price">$10000</p>
-                        <button class="products__button" type="button"
+                        <button class="all-products__button" type="button"
                         data-id="2"
                         data-name="1984 - George Orwell"
                         data-price="10000">
@@ -73,7 +73,7 @@
                         <a class="products__link" href="#"><h3 class="products__title">La Niña Gorda - Marie Luise Kaschnitz</h3></a>
                         <p class="products__description">Libro nuevo. En español. Tapa blanda.</p>
                         <p class="products__price">$15000</p>
-                        <button class="products__button" type="button"
+                        <button class="all-products__button" type="button"
                         data-id="3"
                         data-name="La Niña Gorda - Marie Luise Kaschnitz"
                         data-price="15000">
@@ -175,6 +175,20 @@
             </ul>
         </footer>
     </div>
+
+<!--------- CART PANEL ---------->
+    <aside class="cart" id="cart-panel">
+        <div class="cart__main">
+            <h2 class="cart__title">Mi Carrito</h2>
+            <button class="cart__close" id="cart-close" type="button" aria-label="Cerrar carrito"><i class="fa-regular fa-circle-xmark"></i></button>
+        </div>
+
+        <ul class="cart__list" id="cart-list"></ul>
+
+        <p class="cart__total">Total: <span id="cart-total">0</span></p>
+
+        <button class="cart__clear" id="cart-clear" type="button">Vaciar carrito</button>
+    </aside>
     
 </body>
 </html>

@@ -28,7 +28,7 @@
 
             <ul class="header__actions">
                     <li class="nav__item"><a class="nav__link" href="#"><i class="fa-solid fa-user"></i>Mi cuenta</a></li>
-                    <li class="nav__item"><a class="nav__link" href="#"><i class="fa-solid fa-cart-shopping"></i>Carrito</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#" id="cart-open"><i class="fa-solid fa-cart-shopping"></i>Carrito</a></li>
             </ul>
 
         </header>
@@ -71,6 +71,21 @@
             </ul>
         </footer>
     </div>
+
+
+    <!--------- CART PANEL ---------->
+    <aside class="cart" id="cart-panel">
+        <div class="cart__main">
+            <h2 class="cart__title">Mi Carrito</h2>
+            <button class="cart__close" id="cart-close" type="button" aria-label="Cerrar carrito"><i class="fa-regular fa-circle-xmark"></i></button>
+        </div>
+
+        <ul class="cart__list" id="cart-list"></ul>
+
+        <p class="cart__total">Total: <span id="cart-total">0</span></p>
+
+        <button class="cart__clear" id="cart-clear" type="button">Vaciar carrito</button>
+    </aside>
     
 </body>
 </html>

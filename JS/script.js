@@ -10,6 +10,9 @@ const buttons = document.querySelectorAll(".all-products__button");
 const cartList = document.getElementById("cart-list");
 const cartTotal = document.getElementById("cart-total");
 const clearButton = document.getElementById("cart-clear");
+const cartPanel = document.getElementById("cart-panel");
+const cartClose = document.getElementById("cart-close");
+const cartOpen = document.getElementById("cart-open");
 let cart = JSON.parse(localStorage.getItem("cart")) || []; //Intenta leer lo guardado. Si no hay nada, empieza con un array vacío.
 
 function renderCart() { //"dibuja" el carrito
@@ -18,15 +21,39 @@ function renderCart() { //"dibuja" el carrito
 
     cart.forEach(product => {
         const li = document.createElement("li");
-        li.textContent = product.name + " - $" + product.price + " x" + product.quantity;
+        const span = document.createElement("span");
 
-        const removeButton = document.createElement("button");
-        removeButton.type = "button";
-        removeButton.classList.add("cart__remove");
-        removeButton.dataset.id = product.id;
-        removeButton.textContent = "X";
+        const controls = document.createElement("div");
+        controls.classList.add("cart__controls");
 
-        removeButton.addEventListener("click", function(event) {
+        const minusButton = document.createElement("button");
+        minusButton.type = "button";
+        minusButton.classList.add("cart__minus");
+        minusButton.textContent = "-";
+
+        const productQuantity = document.createElement("span");
+        productQuantity.classList.add("cart__quantity");
+        productQuantity.textContent = product.quantity;
+
+        const plusButton = document.createElement("button");
+        plusButton.type = "button";
+        plusButton.classList.add("cart__plus");
+        plusButton.textContent = "+";
+
+        controls.appendChild(minusButton);
+        controls.appendChild(productQuantity);
+        controls.appendChild(plusButton);
+
+        span.textContent = product.name + " - $" + product.price;
+        span.classList.add("cart__item-text");
+
+        plusButton.addEventListener("click", function() {
+            product.quantity++;
+            saveCart();
+            renderCart();
+        });
+
+        minusButton.addEventListener("click", function() {
             if (product.quantity > 1){
                 product.quantity--;
             } else {
@@ -36,7 +63,8 @@ function renderCart() { //"dibuja" el carrito
             renderCart();
         });
 
-        li.appendChild(removeButton);
+        li.appendChild(span);
+        li.appendChild(controls);
         cartList.appendChild(li);
         total += product.price * product.quantity;
     });
@@ -103,11 +131,26 @@ buttons.forEach(button => { //Botón de "agregar al carrito"
         }
         saveCart();
         renderCart();
+        cartPanel.classList.add("cart--open");
     });
 });
 
-clearButton.addEventListener("click", function() { //Botón de "vaciar carrito"
+if(clearButton) {
+    clearButton.addEventListener("click", function() { //Botón de "vaciar carrito"
     cart = [];
     saveCart();
     renderCart();
-});
+})};
+
+if(cartOpen && cartPanel) {
+    cartOpen.addEventListener("click", function(event) {
+        event.preventDefault();
+        cartPanel.classList.add("cart--open"); //Le agrega la clase cart--open al panel del carrito
+    });
+}
+
+if(cartClose && cartPanel) {
+    cartClose.addEventListener("click", function() {
+        cartPanel.classList.remove("cart--open");
+    });
+}
