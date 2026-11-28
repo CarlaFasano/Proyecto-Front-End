@@ -12,8 +12,9 @@
     <script src="JS/script.js" defer></script>
 
 </head>
-<body>
+<body class="index__body">
     <div class="grid-container">
+
 <!--------- HEADER ---------->
         <header class="header">
             <h1 class="header__title">Tienda de libros TBR</h1>
@@ -32,11 +33,13 @@
             </ul>
 
         </header>
+
 <!--------- HERO ---------->
         <section class="hero">
             <h2 class="hero__title">¿Cuál va a ser el próximo libro en tu pila? ¡Descubrilo acá!</h2>
             <img src="pictures/logo.png" width="550" height="400">
         </section>
+
 <!--------- MAIN ---------->
         <main>
 <!-- FEATURED PRODUCTS SECTION -->
@@ -81,6 +84,7 @@
                     </article>
                 </div>
             </section>
+
 <!-- BOOKS BY GENRE SECTION -->
             <section class="genres">
                 <h2 class="genres__heading">Libros por Género</h2>
@@ -157,6 +161,7 @@
             </section>
 
         </main>
+        
 <!--------- FOOTER ---------->
         <footer class="footer">
             <ul class="footer__list">
@@ -179,16 +184,15 @@
 <!--------- CART PANEL ---------->
     <aside class="cart" id="cart-panel">
         <div class="cart__main">
-            <h2 class="cart__title">Mi Carrito</h2>
-            <button class="cart__close" id="cart-close" type="button" aria-label="Cerrar carrito"><i class="fa-regular fa-circle-xmark"></i></button>
+            <h2 class="cart__title"><i class="fa-solid fa-cart-shopping"></i> Carrito</h2>
+            <button class="cart__close" id="cart-close" type="button" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
         </div>
 
         <ul class="cart__list" id="cart-list"></ul>
 
-        <p class="cart__total">Total: <span id="cart-total">0</span></p>
+        <p class="cart__total">Total: $<span id="cart-total">0</span></p>
 
         <button class="cart__clear" id="cart-clear" type="button">Vaciar carrito</button>
     </aside>
-    
 </body>
 </html>
