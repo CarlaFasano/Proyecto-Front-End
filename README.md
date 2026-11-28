@@ -1,4 +1,29 @@
-Proyecto desarrollado para el curso de Front-End. Se trata de una tienda de libros que contiene varias secciones orientadas a una página de compras básica, tales como: un header con enlaces útiles para navegación, compras, contacto y cuenta de usuario; una sección hero con una presentación simple; un main con una sección de productos destacados, una para navegar por los productos por categoría, y otra con reseñas de clientes; un footer que contiene algunos enlaces de utilidad para la interacción del usuario con el emprendimiento.
+# Tienda TBR
+
+Proyecto desarrollado para el curso de Front-End: una tienda de libros online básica, con varias páginas y funcionalidades de compra.
+
+## Páginas
+
+- **Inicio:** hero de presentación, productos destacados, categorías para explorar y reseñas de clientes.
+- **Productos:** catálogo de libros y una sección con productos obtenidos desde una API.
+- **Contacto:** formulario con validación de campos.
+
+## Funcionalidades
+
+- Carrito de compras con panel lateral: agregar, sumar o restar cantidades, ver el total y vaciarlo.
+- El carrito se guarda en `localStorage`, por lo que se mantiene al recargar o cerrar la página.
+- Consumo de la Fake Store API con `fetch` para mostrar productos como tarjetas.
+- Validación del formulario de contacto con mensajes de error en pantalla.
+- Mensaje de confirmación al agregar un producto al carrito.
+- Buenas prácticas de accesibilidad (texto `alt` en imágenes, navegación con teclado) y SEO básico (metaetiquetas).
+
+## Tecnologías
+
+HTML, CSS y JavaScript (sin librerías ni frameworks).
+
+## Cómo ejecutarlo
+
+Clonar el repositorio y abrir `index.html` en el navegador (o usar la extensión Live Server de VS Code).
 
 ___________________________________________________
 
