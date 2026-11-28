@@ -6,7 +6,7 @@
 
 .index__body {
     background-image: url('../pictures/bookstack.png');
-    color:white;
+    color: white;
     background-position: top right;
     background-size: auto;
     background-repeat: repeat-y;
@@ -33,7 +33,7 @@
 }
 
 .header__title {
-    color:rgb(85, 85, 85);
+    color: rgb(85, 85, 85);
     font-style: normal;
     font-family: 'DM sans', sans-serif;
 }
@@ -56,17 +56,17 @@
 
 .nav__link {
     text-decoration: none;
-    color:rgb(85, 85, 85);
+    color: rgb(85, 85, 85);
     font-weight: bold;
 }
 
-.nav__link i { 
-    font-size: 15px; 
+.nav__link i {
+    font-size: 15px;
     margin-right: 6px;
 }
 
 .hero {
-    display:flex;
+    display: flex;
     flex-direction: column;
     align-items: center;
     background-image: url(../pictures/hero-background.png);
@@ -101,11 +101,11 @@
 }
 
 .contact__form {
-    display:flex;
-    flex-direction:column;
-    gap:10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
     align-items: center;
-    color:rgb(85, 85, 85);
+    color: rgb(85, 85, 85);
     font-family: 'DM sans', sans-serif;
     font-weight: bolder;
     width: 100%;
@@ -118,12 +118,15 @@
 }
 
 .contact__textarea {
-    width: 100%;  /* El área de texto ocupa el 100% del ancho del formulario. */
+    width: 100%;
+    /* El área de texto ocupa el 100% del ancho del formulario. */
     min-height: 100px;
     padding: 10px;
     font-size: 14px;
-    resize: vertical;   /* Esto sirve para poder agrandar manualmente el área de texto hacia abajo. */
-    font-family: inherit;   /* Hereda la fuente del elemento padre, es decir, del contact__form */
+    resize: vertical;
+    /* Esto sirve para poder agrandar manualmente el área de texto hacia abajo. */
+    font-family: inherit;
+    /* Hereda la fuente del elemento padre, es decir, del contact__form */
 }
 
 .contact__button {
@@ -151,11 +154,11 @@
     width: fit-content;
     margin: 40px auto 0;
     text-align: center;
-    background-color:rgb(241, 241, 227);
+    background-color: rgb(241, 241, 227);
 }
 
 .products__heading {
-    color: rgb(85, 85, 85) ;
+    color: rgb(85, 85, 85);
     font-size: 30px;
     font-family: 'DM sans', sans-serif;
 }
@@ -168,7 +171,7 @@
 }
 
 .products__item {
-    display:flex;
+    display: flex;
     flex-direction: column;
     background-color: #ceaef4;
     text-align: center;
@@ -176,14 +179,15 @@
     justify-content: space-between;
     width: 250px;
     padding: 10px;
-    margin:10px;
+    margin: 10px;
     overflow: hidden;
     border-radius: 8px;
-    box-sizing: border-box; /* Esto sirve para que el padding no le sume más altura que la definida. */
+    box-sizing: border-box;
+    /* Esto sirve para que el padding no le sume más altura que la definida. */
 }
 
-.products__picture{
-    width:100%;
+.products__picture {
+    width: 100%;
     height: 200px;
     object-fit: cover;
 }
@@ -198,7 +202,7 @@
     font-size: 22px;
     margin-bottom: 0;
     margin-top: 15px;
-    display:-webkit-box;
+    display: -webkit-box;
     -webkit-line-clamp: 2;
     line-clamp: 2;
     -webkit-box-orient: vertical;
@@ -207,9 +211,9 @@
 }
 
 .products__description {
-    color:  rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-size: 16px;
-    margin:0.3rem 0 0 0;
+    margin: 0.3rem 0 0 0;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     line-clamp: 2;
@@ -219,7 +223,7 @@
 }
 
 .products__price {
-    color:  rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-size: 25px;
     font-weight: bold;
     margin-top: auto;
@@ -240,37 +244,38 @@
     width: fit-content;
     margin: 40px auto 0;
     text-align: center;
-    background-color:rgb(241, 241, 227);
+    background-color: rgb(241, 241, 227);
 }
 
 .genres__heading {
-    color: rgb(85, 85, 85) ;
+    color: rgb(85, 85, 85);
     font-size: 30px;
     font-family: 'DM sans', sans-serif;
 }
 
 .genres__grid {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
     justify-content: center;
     align-items: center;
 }
 
 .genres__item {
-    display:flex;
+    display: flex;
     flex-direction: column;
     background-color: #ceaef4;
     text-align: center;
-    min-height: 200px;  /* La caja va a crecer lo que necesite de acuerdo al contenido. */
+    min-height: 200px;
+    /* La caja va a crecer lo que necesite de acuerdo al contenido. */
     width: 250px;
     padding: 10px;
-    margin:10px;
+    margin: 10px;
     overflow: hidden;
     border-radius: 8px;
 }
 
-.genres__picture{
-    width:100%;
+.genres__picture {
+    width: 100%;
     height: 200px;
     object-fit: cover;
 }
@@ -291,11 +296,11 @@
     width: fit-content;
     margin: 40px auto 40px;
     text-align: center;
-    background-color:rgb(241, 241, 227);
+    background-color: rgb(241, 241, 227);
 }
 
 .reviews__heading {
-    color: rgb(85, 85, 85) ;
+    color: rgb(85, 85, 85);
     font-size: 30px;
     font-family: 'DM sans', sans-serif;
 }
@@ -310,7 +315,7 @@
 }
 
 .reviews__item {
-    display:flex;
+    display: flex;
     flex-direction: column;
     border-style: double;
     border-color: rgb(85, 85, 85);
@@ -319,7 +324,7 @@
     height: 200px;
     width: 250px;
     padding: 12px;
-    margin:10px;
+    margin: 10px;
     border-radius: 8px;
 }
 
@@ -351,7 +356,7 @@
 }
 
 .all-products__heading {
-    color: rgb(85, 85, 85) ;
+    color: rgb(85, 85, 85);
     font-size: 30px;
     font-family: 'DM sans', sans-serif;
 }
@@ -362,12 +367,14 @@
     gap: 2px;
     justify-content: center;
     align-items: center;
-    max-width: 1100px; /* ancho máximo del contenido */
-    margin: 0 auto;    /* centra el grid dentro de .all-products */
+    max-width: 1100px;
+    /* ancho máximo del contenido */
+    margin: 0 auto;
+    /* centra el grid dentro de .all-products */
 }
 
 .all-products__item {
-    display:flex;
+    display: flex;
     flex-direction: column;
     background-color: #ceaef4;
     text-align: center;
@@ -375,14 +382,15 @@
     justify-content: space-between;
     width: 250px;
     padding: 10px;
-    margin:10px;
+    margin: 10px;
     overflow: hidden;
     border-radius: 8px;
-    box-sizing: border-box; /* Esto sirve para que el padding no le sume más altura que la definida. */
+    box-sizing: border-box;
+    /* Esto sirve para que el padding no le sume más altura que la definida. */
 }
 
 .all-products__title {
-    display:-webkit-box;
+    display: -webkit-box;
     -webkit-line-clamp: 2;
     line-clamp: 2;
     -webkit-box-orient: vertical;
@@ -395,8 +403,8 @@
     min-height: 2.4em;
 }
 
-.all-products__picture{
-    width:100%;
+.all-products__picture {
+    width: 100%;
     height: 200px;
     object-fit: contain;
     background-color: white;
@@ -408,7 +416,7 @@
 }
 
 .all-products__price {
-    color:  rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-size: 22px;
     font-weight: bold;
     margin: 0.5rem 0;
@@ -441,16 +449,16 @@
 }
 
 .footer__list {
-    list-style:none;
-    display:flex;
-    flex-direction:column;
-    gap:2px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
     align-items: flex-start;
 }
 
 .footer__link {
     text-decoration: none;
-    color:rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-family: 'DM sans', sans-serif;
     font-weight: bolder;
 }
@@ -460,35 +468,36 @@
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: flex-end;
-    gap:13px;
+    gap: 13px;
     list-style: none;
 }
 
-.footer__link i { 
+.footer__link i {
     font-size: 23px;
 }
 
 .footer__text {
     margin-top: 17px;
     font-size: 14px;
-    color:rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-family: 'DM sans', sans-serif;
 }
 
 .footer__item--network {
-    flex-basis: 100%; /* Esto sirve para que @TiendaTBR ocupe el 100% del ancho de la pantalla y el flex-wrap de footer__social empuje los iconos de redes sociales hacia abajo.  */
+    flex-basis: 100%;
+    /* Esto sirve para que @TiendaTBR ocupe el 100% del ancho de la pantalla y el flex-wrap de footer__social empuje los iconos de redes sociales hacia abajo.  */
     text-align: right;
 }
 
 .footer__network {
     font-size: 16px;
     font-weight: bolder;
-    color:rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-family: 'DM sans', sans-serif;
 }
 
 .cart__title {
-    color:rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-family: 'DM Sans', sans-serif;
     font-size: 17px;
 }
@@ -497,27 +506,35 @@
     display: flex;
     flex-direction: column;
     position: fixed;
-    transform: translateX(100%); /*Oculta el panel del carrito */
+    transform: translateX(100%);
+    /*Oculta el panel del carrito */
     top: 0;
     right: 0;
     width: 360px;
     height: 100%;
     background-color: rgb(241, 241, 227);
-    z-index: 100;  /*Pone el panel por encima de la página */
+    z-index: 100;
+    /*Pone el panel por encima de la página */
     padding: 1rem;
-    transition: transform 0.3s; /* Le da al panel un movimiento suave */
+    transition: transform 0.3s;
+    /* Le da al panel un movimiento suave */
 }
 
-.cart--open { /* Hace que entre el panel del carrito a la vista */
-    transform: translateX(0); /*Pisa a la regla transform de .cart */
+.cart--open {
+    /* Hace que entre el panel del carrito a la vista */
+    transform: translateX(0);
+    /*Pisa a la regla transform de .cart */
 }
 
 .cart__list {
-    flex-grow: 1;       /* ocupa todo el espacio libre */
-    min-height: 0;      /* permite que el scroll funcione dentro del flex */
-    overflow-y: auto;   /* scroll propio si la lista es larga */
+    flex-grow: 1;
+    /* ocupa todo el espacio libre */
+    min-height: 0;
+    /* permite que el scroll funcione dentro del flex */
+    overflow-y: auto;
+    /* scroll propio si la lista es larga */
     list-style: none;
-    color:rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-family: 'DM sans', sans-serif;
     font-size: 15px;
     font-weight: bolder;
@@ -525,25 +542,33 @@
 }
 
 .cart__list li {
-    display: flex;
+    display: grid;
     justify-content: space-between;
-    align-items: flex-start;
-    gap: 0.5rem;
+    grid-template-columns: 1fr auto;
+    /* columna izquierda flexible, derecha del ancho del precio */
+    grid-template-rows: auto auto;
+    column-gap: 0.75rem;
+    row-gap: 0.4rem;
     margin-bottom: 0.75rem;
 }
 
 .cart__item-text {
-    flex-grow: 1;
+    grid-column: 1;
+    grid-row: 1;
 }
 
 .cart__price {
-    flex-shrink: 0;
-    min-width: 4rem;    /* ancho fijo de la columna */
+    grid-column: 2;
+    /* Pone el precio en la columna 2, o sea, a la derecha */
+    grid-row: 1 / span 2;
+    /* 1: donde empieza; span 2: cuantas filas abarca */
+    align-self: start;
+    /* centrado vertical */
     text-align: right;
 }
 
 .cart__total {
-    color:rgb(74, 72, 72);
+    color: rgb(74, 72, 72);
     font-family: 'DM sans', sans-serif;
     font-size: 17px;
     font-weight: bolder;
@@ -580,8 +605,11 @@
 
 .cart__controls {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.1rem;
+    grid-column: 1;
+    grid-row: 2;
 }
 
 .cart__minus,
@@ -598,6 +626,25 @@
 .cart__quantity {
     min-width: 1.5rem;
     text-align: center;
+}
+
+.toast {
+    position: fixed;
+    top: 0.8rem;
+    right: 3rem;
+    background-color: #ceaef4;
+    color: rgb(74, 72, 72);
+    padding: 10px 20px;
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 200;
+    font-family: 'DM sans', sans-serif;
+}
+
+.toast--visible {
+    opacity: 1;
 }
 
 /* Media Queries */

@@ -1,21 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/styles.css">
     <title>Página principal - Tienda TBR</title>
+    <meta name="description"
+        content="Tienda TBR: libros nuevos y usados en español e inglés. Novelas, ciencia ficción y más.">
+    <meta name="keywords" content="libros, tienda de libros, libros usados, novelas">
+    <link rel="stylesheet" href="CSS/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <script src="JS/script.js" defer></script>
 
 </head>
+
 <body class="index__body">
     <div class="grid-container">
 
-<!--------- HEADER ---------->
+        <!--------- HEADER ---------->
         <header class="header">
             <h1 class="header__title">Tienda de libros TBR</h1>
 
@@ -28,152 +35,188 @@
             </nav>
 
             <ul class="header__actions">
-                    <li class="nav__item"><a class="nav__link" href="#"><i class="fa-solid fa-user"></i>Mi cuenta</a></li>
-                    <li class="nav__item"><a class="nav__link" id="cart-open" href="#"><i class="fa-solid fa-cart-shopping"></i>Carrito</a></li>
+                <li class="nav__item"><a class="nav__link" href="#"><i class="fa-solid fa-user"></i>Mi cuenta</a></li>
+                <li class="nav__item"><a class="nav__link" id="cart-open" href="#"><i
+                            class="fa-solid fa-cart-shopping"></i>Carrito</a></li>
             </ul>
 
         </header>
 
-<!--------- HERO ---------->
+        <!--------- HERO ---------->
         <section class="hero">
             <h2 class="hero__title">¿Cuál va a ser el próximo libro en tu pila? ¡Descubrilo acá!</h2>
             <img src="pictures/logo.png" width="550" height="400">
         </section>
 
-<!--------- MAIN ---------->
+        <!--------- MAIN ---------->
         <main>
-<!-- FEATURED PRODUCTS SECTION -->
+            <!-- FEATURED PRODUCTS SECTION -->
             <section class="products">
                 <h2 class="products__heading">Productos Destacados</h2>
 
                 <div class="products__grid">
                     <article class="products__item">
-                        <img class="products__picture"  src="pictures/animal-farm.webp" alt="Libro Animal Farm George Orwell" width="230" height="300">
-                        <a class="products__link" href="#"><h3 class="products__title">Animal Farm - George Orwell</h3></a>
+                        <img class="products__picture" src="pictures/animal-farm.webp"
+                            alt="Libro Animal Farm George Orwell" width="230" height="300">
+                        <a class="products__link" href="#">
+                            <h3 class="products__title">Animal Farm - George Orwell</h3>
+                        </a>
                         <p class="products__description">Libro usado. En inglés. Tamaño bolsillo.</p>
                         <p class="products__price">$5000</p>
-                        <button class="all-products__button" type="button"
-                        data-id="1"
-                        data-name="Animal Farm - George Orwell"
-                        data-price="5000">
-                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</button>
+                        <button class="all-products__button" type="button" data-id="1"
+                            data-name="Animal Farm - George Orwell" data-price="5000">
+                            <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</button>
                     </article>
 
                     <article class="products__item">
-                        <img class="products__picture" src="pictures/1984.webp" alt="Libro 1984 George Orwell" width="230" height="300">
-                        <a class="products__link" href="#"><h3 class="products__title">1984 - George Orwell</h3></a>
+                        <img class="products__picture" src="pictures/1984.webp" alt="Libro 1984 George Orwell"
+                            width="230" height="300">
+                        <a class="products__link" href="#">
+                            <h3 class="products__title">1984 - George Orwell</h3>
+                        </a>
                         <p class="products__description">Libro usado. En español. Edición especial.</p>
                         <p class="products__price">$10000</p>
-                        <button class="all-products__button" type="button"
-                        data-id="2"
-                        data-name="1984 - George Orwell"
-                        data-price="10000">
-                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</button>
+                        <button class="all-products__button" type="button" data-id="2" data-name="1984 - George Orwell"
+                            data-price="10000">
+                            <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</button>
                     </article>
 
                     <article class="products__item">
-                        <img class="products__picture" src="pictures/laniñagorda.webp" alt="Libro La Niña Gorda" width="230" height="300">
-                        <a class="products__link" href="#"><h3 class="products__title">La Niña Gorda - Marie Luise Kaschnitz</h3></a>
+                        <img class="products__picture" src="pictures/laniñagorda.webp" alt="Libro La Niña Gorda"
+                            width="230" height="300">
+                        <a class="products__link" href="#">
+                            <h3 class="products__title">La Niña Gorda - Marie Luise Kaschnitz</h3>
+                        </a>
                         <p class="products__description">Libro nuevo. En español. Tapa blanda.</p>
                         <p class="products__price">$15000</p>
-                        <button class="all-products__button" type="button"
-                        data-id="3"
-                        data-name="La Niña Gorda - Marie Luise Kaschnitz"
-                        data-price="15000">
-                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</button>
+                        <button class="all-products__button" type="button" data-id="3"
+                            data-name="La Niña Gorda - Marie Luise Kaschnitz" data-price="15000">
+                            <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</button>
                     </article>
                 </div>
             </section>
 
-<!-- BOOKS BY GENRE SECTION -->
+            <!-- BOOKS BY GENRE SECTION -->
             <section class="genres">
                 <h2 class="genres__heading">Libros por Género</h2>
 
                 <div class="genres__grid">
                     <article class="genres__item">
-                        <img class="genres__picture" src="pictures/sci-fi.jpg" alt="Género Ciencia Ficción" width="350" height="250">
-                        <a class="genres__link" href="#"><h3 class="genres__title">Ciencia Ficción</h3></a>
+                        <img class="genres__picture" src="pictures/sci-fi.jpg" alt="Género Ciencia Ficción" width="350"
+                            height="250">
+                        <a class="genres__link" href="#">
+                            <h3 class="genres__title">Ciencia Ficción</h3>
+                        </a>
                     </article>
 
                     <article class="genres__item">
-                        <img class="genres__picture" src="pictures/horror.webp" alt="Género Terror" width="350" height="250">
-                        <a class="genres__link" href="#"><h3 class="genres__title">Terror</h3></a>
+                        <img class="genres__picture" src="pictures/horror.webp" alt="Género Terror" width="350"
+                            height="250">
+                        <a class="genres__link" href="#">
+                            <h3 class="genres__title">Terror</h3>
+                        </a>
                     </article>
 
                     <article class="genres__item">
-                        <img class="genres__picture" src="pictures/fantasy.webp" alt="Género Fantasía" width="300" height="300">
-                        <a class="genres__link" href="#"><h3 class="genres__title">Fantasía</h3></a>
+                        <img class="genres__picture" src="pictures/fantasy.webp" alt="Género Fantasía" width="300"
+                            height="300">
+                        <a class="genres__link" href="#">
+                            <h3 class="genres__title">Fantasía</h3>
+                        </a>
                     </article>
 
                     <article class="genres__item">
-                        <img class="genres__picture" src="pictures/we-dystopia.jpg" alt="Género Distópico" width="280" height="300">
-                        <a class="genres__link" href="#"><h3 class="genres__title">Distopia</h3></a>
+                        <img class="genres__picture" src="pictures/we-dystopia.jpg" alt="Género Distópico" width="280"
+                            height="300">
+                        <a class="genres__link" href="#">
+                            <h3 class="genres__title">Distopia</h3>
+                        </a>
                     </article>
 
                     <article class="genres__item">
-                        <img class="genres__picture" src="pictures/young-adult.jpg" alt="Género Young Adult" width="280" height="300">
-                        <a class="genres__link" href="#"><h3 class="genres__title">Young Adult</h3></a>
+                        <img class="genres__picture" src="pictures/young-adult.jpg" alt="Género Young Adult" width="280"
+                            height="300">
+                        <a class="genres__link" href="#">
+                            <h3 class="genres__title">Young Adult</h3>
+                        </a>
                     </article>
 
                     <article class="genres__item">
-                        <img class="genres__picture" src="pictures/poetry.jpg" alt="Género Poesía" width="280" height="300">
-                        <a class="genres__link" href="#"><h3 class="genres__title">Poesía</h3></a>
+                        <img class="genres__picture" src="pictures/poetry.jpg" alt="Género Poesía" width="280"
+                            height="300">
+                        <a class="genres__link" href="#">
+                            <h3 class="genres__title">Poesía</h3>
+                        </a>
                     </article>
                 </div>
             </section>
 
-<!-- REVIEW SECTION -->
+            <!-- REVIEW SECTION -->
             <section class="reviews">
                 <h2 class="reviews__heading">Reseñas de Nuestros Clientes</h2>
 
                 <div class="reviews__grid">
-                <article class="reviews__item">
-                    <p class="reviews__text">Es la segunda vez que compro y la atención al cliente es excelente. Siempre responden dudas y los envíos son súper rápidos.</p>
-                    <p class="reviews__signature">— Kiara M.</p>
-                </article>
+                    <article class="reviews__item">
+                        <p class="reviews__text">Es la segunda vez que compro y la atención al cliente es excelente.
+                            Siempre responden dudas y los envíos son súper rápidos.</p>
+                        <p class="reviews__signature">— Kiara M.</p>
+                    </article>
 
-                <article class="reviews__item">
-                    <p class="reviews__text">Me encanta la variedad de libros que tienen, y si justo estás buscando alguno que no está en la tienda, ellos tratan de conseguirtelo. No tardan nada en enviar los pedidos y la presentación de las cajas son hermosas. Se nota la dedicación hacia el cliente. Los recomiendo sin duda alguna. Volvería a comprar mil veces más. </p>
-                    <p class="reviews__signature">— Serena S.</p>
-                </article>
+                    <article class="reviews__item">
+                        <p class="reviews__text">Me encanta la variedad de libros que tienen, y si justo estás buscando
+                            alguno que no está en la tienda, ellos tratan de conseguirtelo. No tardan nada en enviar los
+                            pedidos y la presentación de las cajas son hermosas. Se nota la dedicación hacia el cliente.
+                            Los recomiendo sin duda alguna. Volvería a comprar mil veces más. </p>
+                        <p class="reviews__signature">— Serena S.</p>
+                    </article>
 
-                <article class="reviews__item">
-                    <p class="reviews__text">Recibí mis productos en tiempo y forma. 10/10</p>
-                    <p class="reviews__signature">— Santi T.</p>
-                </article>
+                    <article class="reviews__item">
+                        <p class="reviews__text">Recibí mis productos en tiempo y forma. 10/10</p>
+                        <p class="reviews__signature">— Santi T.</p>
+                    </article>
 
-                <article class="reviews__item">
-                    <p class="reviews__text">Es mi sitio favorito para comprar libros. Tienen la mejor variedad de libros y atención al cliente.</p>
-                    <p class="reviews__signature">— Matias L.</p>
-                </article>
+                    <article class="reviews__item">
+                        <p class="reviews__text">Es mi sitio favorito para comprar libros. Tienen la mejor variedad de
+                            libros y atención al cliente.</p>
+                        <p class="reviews__signature">— Matias L.</p>
+                    </article>
 
-                <article class="reviews__item">
-                    <p class="reviews__text">Siempre recomiendo este emprendimiento a todos mis amigos lectores. Los chicos de tienda TBR son lo más! Las veces que tuve que contactarme con ellos siempre estuvieron a disposición y su trato es muy amable. Amo que sus cajas vengan con regalitos extra, es un detalle muy lindo!</p>
-                    <p class="reviews__signature">— Clara R.</p>
-                </article>
+                    <article class="reviews__item">
+                        <p class="reviews__text">Siempre recomiendo este emprendimiento a todos mis amigos lectores. Los
+                            chicos de tienda TBR son lo más! Las veces que tuve que contactarme con ellos siempre
+                            estuvieron a disposición y su trato es muy amable. Amo que sus cajas vengan con regalitos
+                            extra, es un detalle muy lindo!</p>
+                        <p class="reviews__signature">— Clara R.</p>
+                    </article>
 
-                <article class="reviews__item">
-                    <p class="reviews__text">Es mi primera compra y salió todo perfecto. Los libros me encantaron y ya están en mi pila esperando a ser leídos xD</p>
-                    <p class="reviews__signature">— Martina B.</p>
-                </article>
+                    <article class="reviews__item">
+                        <p class="reviews__text">Es mi primera compra y salió todo perfecto. Los libros me encantaron y
+                            ya están en mi pila esperando a ser leídos xD</p>
+                        <p class="reviews__signature">— Martina B.</p>
+                    </article>
 
                 </div>
             </section>
 
         </main>
-        
-<!--------- FOOTER ---------->
+
+        <!--------- FOOTER ---------->
         <footer class="footer">
             <ul class="footer__list">
                 <li class="footer__item"><a class="footer__link" href="contacto.html">Contacto</a></li>
                 <li class="footer__item"><a class="footer__link" href="#">Preguntas frecuentes</a></li>
                 <li class="footer__item"><a class="footer__link" href="#">Sobre nosotros</a></li>
-                <li class="footer__item"><p class="footer__text">© 2026 Tienda TBR. Todos los derechos reservados.</p></li>
+                <li class="footer__item">
+                    <p class="footer__text">© 2026 Tienda TBR. Todos los derechos reservados.</p>
+                </li>
             </ul>
 
             <ul class="footer__social">
-                <li class="footer__item footer__item--network"><p class="footer__network">@TiendaTBR</p></li>
-                <li class="footer__item"><a class="footer__link" href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                <li class="footer__item footer__item--network">
+                    <p class="footer__network">@TiendaTBR</p>
+                </li>
+                <li class="footer__item"><a class="footer__link" href="#"><i class="fa-brands fa-instagram"></i></a>
+                </li>
                 <li class="footer__item"><a class="footer__link" href="#"><i class="fa-brands fa-twitter"></i></a></li>
                 <li class="footer__item"><a class="footer__link" href="#"><i class="fa-brands fa-facebook"></i></a></li>
                 <li class="footer__item"><a class="footer__link" href="#"><i class="fa-brands fa-tiktok"></i></a></li>
@@ -181,11 +224,12 @@
         </footer>
     </div>
 
-<!--------- CART PANEL ---------->
+    <!--------- CART PANEL ---------->
     <aside class="cart" id="cart-panel">
         <div class="cart__main">
             <h2 class="cart__title"><i class="fa-solid fa-cart-shopping"></i> Carrito</h2>
-            <button class="cart__close" id="cart-close" type="button" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
+            <button class="cart__close" id="cart-close" type="button" aria-label="Cerrar carrito"><i
+                    class="fa-solid fa-xmark"></i></button>
         </div>
 
         <ul class="cart__list" id="cart-list"></ul>
@@ -194,5 +238,8 @@
 
         <button class="cart__clear" id="cart-clear" type="button">Vaciar carrito</button>
     </aside>
+
+    <p class="toast" id="toast"></p>
 </body>
+
 </html>

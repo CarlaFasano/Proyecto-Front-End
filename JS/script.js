@@ -14,6 +14,7 @@ const cartPanel = document.getElementById("cart-panel");
 const cartClose = document.getElementById("cart-close");
 const cartOpen = document.getElementById("cart-open");
 const apiProducts = document.getElementById("api-products");
+const toast = document.getElementById("toast");
 let cart = JSON.parse(localStorage.getItem("cart")) || []; //Intenta leer lo guardado. Si no hay nada, empieza con un array vacío.
 
 function renderCart() { //Función que "dibuja" el carrito
@@ -93,6 +94,13 @@ function addToCart(item) {
     saveCart();
     renderCart();
     cartPanel.classList.add("cart--open");
+
+    toast.textContent = "Producto agregado correctamente";
+    toast.classList.add("toast--visible");
+
+    setTimeout(function () {
+        toast.classList.remove("toast--visible");
+    }, 2000);
 }
 
 async function loadApiProducts() {
