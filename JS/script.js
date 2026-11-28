@@ -170,8 +170,9 @@ if (apiProducts) {
 
 
 if (form) {
-    form.addEventListener("submit", function (event) {
+    form.addEventListener("submit", async function (event) {
         event.preventDefault();
+        messageSent.textContent = "";
         let formularioValido = true;
 
         errorName.textContent = "";
@@ -196,7 +197,27 @@ if (form) {
         }
 
         if (formularioValido) {
-            messageSent.textContent = "¡Mensaje enviado con éxito!";
+            try {
+                const response = await fetch(form.action, {
+                    method: "POST",
+                    body: new FormData(form), //junta los campos del formulario
+                    headers: {"Accept" : "application/json"} //le pide a Formspree que responda con datos en vez de redirigir
+                });
+
+                if(response.ok) {
+                    messageSent.textContent = "¡Mensaje enviado con éxito!";
+                    form.reset();
+
+                    setTimeout(function () {
+                        messageSent.textContent = "";
+                    }, 3000);
+
+                } else {
+                    messageSent.textContent = "No se pudo enviar el mensaje. Intentá de nuevo.";
+                }
+            } catch (error) {
+                messageSent.textContent = "Error de conexión. Intentá de nuevo.";
+            }
         }
     });
 }
